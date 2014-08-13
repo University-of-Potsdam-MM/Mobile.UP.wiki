@@ -1,9 +1,13 @@
 ## Fremdbibliotheken
 
-* Underscore.JS http://underscorejs.org/
-* Q https://github.com/kriskowal/q
-* Datebox https://github.com/jtsage/jquery-mobile-datebox
-* Machina JS https://github.com/ifandelse/machina.js
+| Technologie        | Verwendungszweck           | Link  |
+| ------------- |-------------|:-----:|
+| nodejs      | zur primären Installation von Bower | http://nodejs.org |
+| require.js | Dependency Library für Javascript | http://requirejs.org |
+| Underscore.JS | javaScript-tool library | http://underscorejs.org/ |
+| Q | Library für den Umgang mit Promises | https://github.com/kriskowal/q |
+| Datebox | für Datums- und Zeitangaben | https://github.com/jtsage/jquery-mobile-datebox |
+
 
 ## API's
 
