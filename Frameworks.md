@@ -17,3 +17,4 @@
 ## Eigene Bibliotheken:
 * [utils](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/www/js/lib/utils.js)
 * [transport.util](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/www/js/modules/transport.util.js)
+* [moodle.api](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/www/js/modules/moodle.api.js)
