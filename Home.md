@@ -1,11 +1,25 @@
 Welcome to the UP.App wiki!
 
-Funktionsübersicht:
-* Neuigkeiten (_in Entwicklung_)
-* Veranstaltungen (_in Entwicklung_)
-* Moodle (_in Entwicklung_)
-* Leistungsübersicht (_in Entwicklung_)
-* Vorlesungsverzeichnis (_in Entwicklung_)
+# Funktionsübersicht:
+
+| Funktion        | Status | Schnittstelle |
+| ------------- |-------------|-------------|
+| Neuigkeiten | in Entwicklung | RSS |
+| Veranstaltungen | in Entwicklung | RSS |
+| Vorlesungsverzeichnis | fertiggestellt | pulsAPI |
+| Leistungsübersicht | fertiggestellt | pulsAPI |
+| Moodle | fertiggestellt | Moodle-Webservice |
+| Lagepläne | fertiggestellt | Google Maps |
+| Raumbelegung | fertiggestellt | roomsAPI |
+| Öffnungszeiten| fertiggestellt | JSON |
+| Bus & Bahn | fertiggestellt | VBB |
+| Mensen & Speisepläne | fertiggestellt | mensaAPI |
+| Notrufnummern | fertiggestellt | JSON |
+| Hochschulsport | fertiggestellt | Seitenverlinkung |
+| Bibliothekssuche | fertiggestellt | SRU, DAIA |
+| Impressum | fertiggestellt | - |
+| Authentifzierung | fertiggestellt | Moodle-Webservice |
+
 
 ## Entwicklung
 
