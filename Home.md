@@ -1,5 +1,8 @@
 Welcome to the UP.App wiki!
 
+# Meilensteine
+https://github.com/University-of-Potsdam-MM/UP.App/issues?q=milestone%3A%22Version+1.0%22
+
 # Funktionsübersicht:
 
 | Funktion        | Status | Schnittstelle |
