@@ -8,6 +8,7 @@
 | Q | Library für den Umgang mit Promises | https://github.com/kriskowal/q |
 | Datebox | für Datums- und Zeitangaben | https://github.com/jtsage/jquery-mobile-datebox |
 
+https://github.com/DanialK/advanced-security-in-backbone/blob/master/public/scripts/Session.js
 
 ## API's
 
