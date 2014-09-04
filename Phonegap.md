@@ -1,0 +1,3 @@
+```
+npm -g update phonegap
+```
