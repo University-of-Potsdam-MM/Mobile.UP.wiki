@@ -2,6 +2,10 @@
 npm -g update phonegap
 ```
 
+```
+adb logcat CordovaLog:D *:S
+```
+
 # Plugins
 
 ## org.apache.cordova.inappbrowser
