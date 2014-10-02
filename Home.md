@@ -6,8 +6,9 @@ https://github.com/University-of-Potsdam-MM/UP.App/issues?q=milestone%3A%22Versi
 
 ## Versionen
 
-Release Version WiSe 14/15: 3.0
-Release Version SoSe 15: 3.1
+Release Version WiSe 14/15: **3.0**
+
+Release Version SoSe 15: **3.1**
 
 # Funktionsübersicht:
 
