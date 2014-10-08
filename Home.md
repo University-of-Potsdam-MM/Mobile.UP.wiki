@@ -26,7 +26,7 @@ Release Version SoSe 15: **3.1**
 | Mensen & Speisepläne | fertiggestellt | mensaAPI |
 | Notrufnummern | fertiggestellt | JSON |
 | Hochschulsport | fertiggestellt | Seitenverlinkung |
-| Bibliothekssuche | fertiggestellt | SRU, DAIA |
+| [[Bibliothekssuche]] | fertiggestellt | SRU, DAIA |
 | Impressum | fertiggestellt | - |
 | Authentifzierung | fertiggestellt | Moodle-Webservice |
 
