@@ -11,6 +11,8 @@ phonegap run android
 ```
 
 ## Entwicklung zur Releaseversion am Beispiel von Reflect.UP
+
+siehe auch http://www.adamwadeharris.com/sign-publish-phonegap-app-google-play-store-windows/
 ```
 #
 # 1. Anlegen eines Keystore
@@ -44,28 +46,15 @@ jarsigner -verify -verbose -certs AppName-release-unsigned.apk
 # 7. Falls Warnung angezeigt wird, dann
 #
 zipalign -v 4 AppName-release-unsigned.apk AppName.apk
-
 ```
-
-5) 
-
-
-
-
-
 
 # Plugins
 
-## org.apache.cordova.inappbrowser
-
-## org.apache.cordova.splashscreen
-
-## org.apache.cordova.dialogs
-
-## nl.x-services.plugins.calendar
-
-## org.apache.cordova.device
-
-## org.apache.cordova.network-information
+- org.apache.cordova.inappbrowser
+- org.apache.cordova.splashscreen
+- org.apache.cordova.dialogs
+- nl.x-services.plugins.calendar
+- org.apache.cordova.device
+- org.apache.cordova.network-information
 
 http://plugins.cordova.io/#/package/org.apache.cordova.network-information
