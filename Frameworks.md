@@ -13,6 +13,13 @@
 
 https://github.com/DanialK/advanced-security-in-backbone/blob/master/public/scripts/Session.js
 
+### Update von Abhängigkeiten 
+
+
+```
+npm install
+./script/vendor.sh
+```
 ## API's
 
 * https://developers.google.com/loader/
