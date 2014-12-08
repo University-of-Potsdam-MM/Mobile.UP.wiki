@@ -8,6 +8,7 @@ adb logcat CordovaLog:D *:S
 
 ```
 phonegap run android
+sh script\fullbuild android
 ```
 
 ## Entwicklung zur Releaseversion am Beispiel von Reflect.UP
