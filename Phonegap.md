@@ -56,11 +56,4 @@ Bei mir war danach außerdem ein Neustart nötig.
 
 # Plugins
 
-- org.apache.cordova.inappbrowser
-- org.apache.cordova.splashscreen
-- org.apache.cordova.dialogs
-- nl.x-services.plugins.calendar
-- org.apache.cordova.device
-- org.apache.cordova.network-information
-
-http://plugins.cordova.io/#/package/org.apache.cordova.network-information
+Eine aktuelle Übersicht der aktuell verwendeten Plugins lässt sich unter [script/add-plugins.sh](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/script/add-plugins.sh) einsehen.
