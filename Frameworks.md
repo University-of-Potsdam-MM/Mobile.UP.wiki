@@ -6,7 +6,7 @@
 | require.js | Dependency Library für Javascript | http://requirejs.org | |
 | Underscore.JS | javaScript-tool library | http://underscorejs.org/ | |
 | Q | Library für den Umgang mit Promises | | https://github.com/kriskowal/q  |
-| Datebox | für Datums- und Zeitangaben | https://github.com/jtsage/jquery-mobile-datebox | |
+| Datebox | für Datums- und Zeitangaben | | https://github.com/jtsage/jquery-mobile-datebox |
 | Moment.js | für Zeit und Datumsformatierungen | http://momentjs.com/ | https://github.com/moment/moment-timezone/ |
 |Backbone-fetch-cache | Caching von fetches | | https://github.com/madglory/backbone-fetch-cache |
 | FastClick | For Click Events | | https://github.com/ftlabs/fastclick |
