@@ -41,4 +41,4 @@ This is how it works for me on OS X:
 
 $ open -a '/Applications/Google Chrome.app' --args --disable-web-security
 ```
-Alternativ hat sich das CORS-Plugin für Chrome bewährt: https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi
+Alternativ hat sich das [CORS-Plugin für Chrome (https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi)](https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi) bewährt.
