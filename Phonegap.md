@@ -4,7 +4,7 @@ Installiere den Node Package Manager [npm](https://www.npmjs.com/package/npm) so
 
 Im UP.App Verzeichniss run `mkdir .cordova`
 
-**Anmerkung**: unter Mac OSX sollte unter _>Get Info_ die .App extension entfernen werden damit das  Verzeichnis als Verzeichnis und nicht als Applikation erkannt wird.
+**Anmerkung**: unter OSX sollte unter _>Get Info_ die .App extension entfernen werden damit das  Verzeichnis als Verzeichnis und nicht als Applikation erkannt wird.
 
 ### ios
 ```
@@ -16,6 +16,12 @@ In Xcode kann das Projekt (unter platforms > ios > Mobile.UP.xcodeproj) im Simul
 
 
 ### android
+
+```
+sh script/fullbuild.sh android
+```
+möglicherweise muss zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html)(target 19) installiert werden (unter OSX am beste mit homebrew `brew install ant` und `brew install android-sdk`)
+
 ...
 
 ### Bei tiefgreigrfenden Änderungen
