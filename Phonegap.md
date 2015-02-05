@@ -1,15 +1,37 @@
-```
-npm -g update phonegap
-```
+## Erste Schritte
 
-```
-adb logcat CordovaLog:D *:S
-```
+Installiere den Node Package Manager [npm](https://www.npmjs.com/package/npm) sowie [PhoneGap](http://phonegap.com/install/).
 
+Im UP.App Verzeichniss run `mkdir .cordova`
+
+**Anmerkung**: unter Mac OSX sollte unter _>Get Info_ die .App extension entfernen werden damit das  Verzeichnis als Verzeichnis und nicht als Applikation erkannt wird.
+
+### ios
+```
+sh script/fullbuild.sh ios
+```
+Es wird eine Apple Developer ID benötigt um die Applikation auf einem Testgerät laufen zu lassen.
+
+In Xcode kann das Projekt (unter platforms > ios > Mobile.UP.xcodeproj) im Simulator ausgeführt werden.
+
+
+### android
+...
+
+### Bei tiefgreigrfenden Änderungen
+
+zB Plugins hinzufügen
 ```
 phonegap run android
 sh script\fullbuild android
 ```
+
+Um javascript Console auf Gerät ansehen zu können:
+```
+adb logcat CordovaLog:D *:S
+```
+
+
 
 ## Entwicklung zur Releaseversion
 
