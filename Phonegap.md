@@ -12,20 +12,21 @@ sh script/fullbuild.sh ios
 ```
 Es wird eine Apple Developer ID benötigt um die Applikation auf einem Testgerät laufen zu lassen.
 
-In Xcode kann das Projekt jedoch einfach (unter platforms > ios > Mobile.UP.xcodeproj) im Simulator ausgeführt werden.
+In Xcode kann das erstellte Projekt (unter _platforms > ios > Mobile.UP.xcodeproj_) jedoch einfach im Simulator ausgeführt werden.
 
 
 ### android
 
+Möglicherweise muss zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html) (target 19) installiert werden (unter OSX am beste mit homebrew `brew install ant` und `brew install android-sdk`)
+
 ```
 sh script/fullbuild.sh android
 ```
-möglicherweise muss zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html) (target 19) installiert werden (unter OSX am beste mit homebrew `brew install ant` und `brew install android-sdk`)
 
 Soll die Applikation auf einem Gerät ausgeführt werden muss dieses vor dem fullbuild angeschlossen werden.
 Ansonsten kann auch ein Android Virtual Device [avd](http://developer.android.com/tools/devices/managing-avds.html) erstellt werden.
 
-### Bei tiefgreigrfenden Änderungen
+### Bei tiefgreifenden Änderungen
 
 zB Plugins hinzufügen
 ```
