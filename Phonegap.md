@@ -17,7 +17,7 @@ In Xcode kann das erstellte Projekt (unter _platforms > ios > Mobile.UP.xcodepro
 
 ### android
 
-Möglicherweise muss zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html) (target 19) installiert werden (unter OSX am beste mit homebrew `brew install ant` und `brew install android-sdk`)
+Möglicherweise muss zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html) (target 19) installiert werden (unter OSX am einfachsten mit homebrew `brew install ant` und `brew install android-sdk`)
 
 ```
 sh script/fullbuild.sh android
