@@ -10,7 +10,7 @@ Release Version WiSe 14/15: **3.0**
 
 Release Version SoSe 15: **3.1**
 
-# Funktionsübersicht:
+# Funktionsübersicht
 
 | Funktion        | Status | Schnittstelle |
 | ------------- |-------------|-------------|
