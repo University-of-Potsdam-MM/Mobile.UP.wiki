@@ -1,10 +1,10 @@
 ## Erste Schritte
 
-Installiere den Node Package Manager [npm](https://www.npmjs.com/package/npm) sowie [PhoneGap](http://phonegap.com/install/).
+Zunächst muss sichergestellt werden, dass Apache sowie der Node Package Manager [npm](https://www.npmjs.com/package/npm) und [PhoneGap](http://phonegap.com/install/) installiert sind.
+
+**Anmerkung**: unter OSX sollte die .App Extension entfernen werden damit das Verzeichnis als Verzeichnis und nicht als Applikation erkannt wird.
 
 Im UP.App Verzeichniss run `mkdir .cordova`
-
-**Anmerkung**: unter OSX sollte unter _>Get Info_ die .App extension entfernen werden damit das  Verzeichnis als Verzeichnis und nicht als Applikation erkannt wird.
 
 ### ios
 ```
