@@ -85,3 +85,8 @@ Haben Sie Ihre Karte fertig bearbeitet, können Sie diese mit Ihren Freunden ode
 
 * Auf der linken Seite finden Sie die Option "Freigeben". Hier können Sie mehrere E-Mail-Adressen eingeben und eine Nachricht für die eingeladenen Personen hinterlassen. Diese bekommen anschließend Ihre Nachricht und den Link für die Karte. Zusätzlich können Sie hier aktivieren, dass die eingeladenen Personen die Karte bearbeiten können.
 * Alternativ können Sie auf das Symbol neben dem Drucker klicken (siehe Bild). Hier erhalten Sie die URL für die Karte, die Sie nun selbst veröffentlichen oder verschicken können.
+
+
+## Ein Beispielfile
+
+finden Sie [hier](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/doku/map_UP-Griebnitzsee.xml)
