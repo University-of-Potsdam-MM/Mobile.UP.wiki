@@ -1,3 +1,40 @@
+# Google Maps JavaScript API Version 3
+
+
+### Version 3: Die Lösung für Kartenanwendungen für den Desktop und für Mobilgeräte
+
+**Hinweis**: Das Google Maps JavaScript API Version 3 ist derzeit das offizielle JavaScript API. Version 2 dieses APIs wird entsprechend unseren Auslaufrichtlinien offiziell nicht mehr unterstützt. Wir empfehlen Ihnen, Ihren Code zu dieser kürzlich aktualisierten und verbesserten Version zu migrieren.
+
+Das Google Maps JavaScript API ermöglicht Ihnen die Einbettung von Google Maps in Ihre Webseiten. Version 3 dieses APIs ist speziell auf höhere Geschwindigkeit und Mobilgeräte sowie auf traditionelle Browser-Anwendungen für den Desktop ausgerichtet.
+
+Das API bietet eine Reihe von Hilfsprogrammen, mit denen Sie über verschiedene Dienste Karten bearbeiten, wie auf der [Google Maps](http://maps.google.com) Website, und Inhalte zu Karten hinzufügen und so stabile Kartenanwendungen auf Ihrer Website erstellen können.
+
+Das Google Maps JavaScript API Version 3 ist ein kostenloser Dienst und für alle Websites verfügbar, die für Besucher kostenlos sind. Weitere Informationen finden Sie in den [Nutzungsbedingungen](https://developers.google.com/maps/terms?hl=de).
+
+
+### Nützliches
+
+**Wie stelle ich Kartenanwendungen auf Mobilgeräten bereit?** 
+
+Das [Google Maps JavaScript API Version 3](https://developers.google.com/maps/documentation/javascript/?hl=de) wurde für Mobilgeräte entwickelt. Es ist für Browser-Anwendungen geeignet, die sowohl für einen Desktop als auch für Geräte ausgelegt sind, deren Webbrowser über eine komplette JavaScript-Implementierung verfügt, z. B. das Apple iPhone.
+
+Bei Anwendungen, die für Geräte ausgelegt sind, die das JavaScript API nicht verwenden können, stellt das [Static Maps API](https://developers.google.com/maps/documentation/staticmaps/?hl=de) Kartenbilder im GIF-, JPG- oder PNG-Format bereit, einschließlich Markierungen und Polylinien. Wenn das Static Maps API außerhalb von browserbasierten Anwendungen genutzt wird, muss das Kartenbild mit Google Maps verknüpft sein.
+ 
+Verwenden Sie zum Einbetten von Karten in eine Android-Anwendung die [Externe Google Maps-Bibliothek für Android](https://developers.google.com/maps/documentation/android/?hl=de).
+
+Verwenden Sie zu Einbetten von Karten in eine native iPhone-Anwendung das [Apple iPhone Map Kit-Framework](https://developer.apple.com/library/ios/documentation/MapKit/Reference/MapKit_Framework_Reference/index.html). 
+
+**Beispiel ansehen (map-simple.html)**
+
+Auch für dieses einfache Beispiel müssen einige Dinge beachtet werden:
+1. Wir deklarieren die Anwendung mithilfe der Deklaration `<!DOCTYPE html>` als HTML5.
+2. Wir binden das Google Maps JavaScript API mithilfe eines `script`-Tag ein.
+3. Wir erstellen ein `div`-Element namens "_map_canvas_", in das die Karte eingebettet wird.
+4. Wir erstellen ein JavaScript-Objektliteral, das eine Reihe von Karteneigenschaften aufnehmen kann.
+5. Wir schreiben eine JavaScript-Funktion, um ein Kartenobjekt zu erstellen.
+6. Wir initialisieren das Kartenobjekt über das Ereignis `onload` des Tags `body`.
+
+
 # Mit Google-Maps eigene Karten erstellen: So geht’s
 
 Mit Google Maps können Sie nicht nur weltweites Kartenmaterial nutzen, sondern auch eigene Karten selbst erstellen. Wir zeigen Ihnen anhand einer kleinen Fahrradroute wie dies funktioniert.
