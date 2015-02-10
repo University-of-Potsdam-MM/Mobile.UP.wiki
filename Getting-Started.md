@@ -6,6 +6,17 @@ Zunächst muss sichergestellt werden, dass Apache sowie der Node Package Manager
 
 Im UP.App Verzeichniss run `mkdir .cordova`
 
+Bei der Entwicklung im Browser bietet es sich an CORS zu aktivieren.
+```
+The command line flag for Chrome is: --disable-web-security
+
+This is how it works for me on OS X:
+
+$ open -a '/Applications/Google Chrome.app' --args --disable-web-security
+```
+Alternativ hat sich das [CORS-Plugin für Chrome (https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi)](https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi) bewährt.
+
+
 ### ios
 ```
 sh script/fullbuild.sh ios
