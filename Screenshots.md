@@ -1,1 +1,1 @@
-Screenshots
+siehe [.screenshots](https://github.com/University-of-Potsdam-MM/UP.App/tree/master/.screenshots)
