@@ -33,12 +33,4 @@ Release Version SoSe 15: **3.1**
 
 ## Entwicklung
 
-Bei der Entwicklung bietet es sich an CORS zu aktivieren.
-```
-The command line flag for Chrome is: --disable-web-security
-
-This is how it works for me on OS X:
-
-$ open -a '/Applications/Google Chrome.app' --args --disable-web-security
-```
-Alternativ hat sich das [CORS-Plugin für Chrome (https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi)](https://chrome.google.com/webstore/detail/nlfbmbojpeacfghkpbjhddihlkkiljbi) bewährt.
+siehe [hier](https://github.com/University-of-Potsdam-MM/UP.App/wiki/Getting-Started)
