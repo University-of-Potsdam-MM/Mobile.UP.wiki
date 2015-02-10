@@ -1,1 +1,1 @@
-siehe [hier](https://github.com/University-of-Potsdam-MM/UP.App/tree/master/.library)
+ganauere Infos zur Bibliothekssuche finden sich [hier](https://github.com/University-of-Potsdam-MM/UP.App/tree/master/.library)
