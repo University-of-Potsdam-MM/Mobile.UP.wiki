@@ -76,11 +76,15 @@ phonegap build android
 cd platforms/android
 ant release
 #
-# 5. Überprüfung
+# 5. In das Release-Verzeichnis wechseln
+#
+cd bin
+#
+# 6. Überprüfung
 #
 jarsigner -verify -certs MobileUP-release.apk
 #
-# 6. Falls Warnung angezeigt wird, dann
+# 7. Falls Warnung angezeigt wird, dann
 #
 zipalign -v 4 MobileUP-release.apk MobileUP.apk
 ```
