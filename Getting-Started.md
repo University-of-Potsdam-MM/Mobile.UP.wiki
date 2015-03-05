@@ -54,7 +54,7 @@ adb logcat CordovaLog:D *:S
 
 ## Entwicklung zur Releaseversion
 
-siehe auch http://www.adamwadeharris.com/sign-publish-phonegap-app-google-play-store-windows/
+Die Anleitung ist auf PhoneGap 3.6.0-0.21.19 ausgelegt. Siehe auch http://www.adamwadeharris.com/sign-publish-phonegap-app-google-play-store-windows/
 ```
 #
 # 1. Keystore aus dem SVN laden
@@ -80,13 +80,9 @@ ant release
 #
 cd bin
 #
-# 6. Überprüfung
+# 6. Fertig! MobileUP-release.apk kann jetzt installiert / veröffentlicht werden
 #
-jarsigner -verify -certs MobileUP-release.apk
-#
-# 7. Falls Warnung angezeigt wird, dann
-#
-zipalign -v 4 MobileUP-release.apk MobileUP.apk
+adb install MobileUP-release.apk
 ```
 
 Falls es beim 4. Schritt eine Fehlermeldung gibt, dass sdk.dir nicht gesetzt ist, hilft es, eine Systemvariable ANDROID_HOME anzulegen, die auf das Android-SDK zeigt. Bei mir sah das dann so aus:
