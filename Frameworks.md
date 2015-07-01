@@ -22,7 +22,7 @@ npm install
 ./script/vendor.sh
 ```
 
-## JQM DateBox
+### JQM DateBox
 
 Download über http://dev.jtsage.com/jQM-DateBox/builder/ mit den Optionen _jQM 1.4.3_, _AMD Bindings included_ und den Components _CalBox_ und _DateBox / TimeBox_.
 
