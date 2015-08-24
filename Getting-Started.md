@@ -83,6 +83,17 @@ cd bin
 # 6. Fertig! MobileUP-release.apk kann jetzt installiert / veröffentlicht werden
 #
 adb install MobileUP-release.apk
+
+#
+# 7. Optional (Sign In Release Mode)
+#
+jarsigner -verbose -keystore <keystore> MobileUP-release-unsigned.apk <alias>
+
+#
+# 8 Zipalign
+#
+zipalign -v 4 MobileUP-release-unsigned.apk MobileUP.apk
+
 ```
 
 Falls es beim 4. Schritt eine Fehlermeldung gibt, dass sdk.dir nicht gesetzt ist, hilft es, eine Systemvariable ANDROID_HOME anzulegen, die auf das Android-SDK zeigt. Bei mir sah das dann so aus:
