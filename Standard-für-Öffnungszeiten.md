@@ -1,0 +1,1 @@
+Für Öffnungszeiten gibt es nur wenige Formate. Ein Übersicht gibt es unter [http://microformats.org/wiki/opening-hours-formats] und [http://microformats.org/wiki/operating-hours].
