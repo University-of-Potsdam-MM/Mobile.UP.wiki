@@ -8,3 +8,7 @@ Die App soll die Sprachen Deutsch und Englisch unterstützen. Dazu wäre es prak
 
 ## RequireJS
 * RequireJS bietet ein [http://requirejs.org/docs/api.html#i18n](i18n-Plugin)
+
+## Moodle Mobile lang
+* https://github.com/moodlehq/moodlemobile/blob/master/lib/mm.lang.js
+* Im Template wird ein String über `<h2><%= MM.lang.s("grades") %></h2>` abgerufen
