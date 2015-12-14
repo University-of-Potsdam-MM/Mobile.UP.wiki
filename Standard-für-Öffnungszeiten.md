@@ -15,3 +15,8 @@ GoodRelations ist ein Standard f√ºr E-Commerce, der auch eine Beschreibung von √
 http://microformats.org/wiki/opening-hours-formats
 
 Kein auf Maschinenverarbeitung ausgelegtes Format, zur Anzeige gedacht.
+
+### Opening_hours
+- https://github.com/opening-hours/opening_hours.js/blob/master/opening_hours.js
+- http://osmlab.github.io/jsopeninghours/
+- https://github.com/AMDmi3/opening_hours.js
