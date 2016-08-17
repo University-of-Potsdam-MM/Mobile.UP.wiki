@@ -48,6 +48,8 @@ sh script\fullbuild android
 Um javascript Console auf Gerät ansehen zu können:
 ```
 adb logcat CordovaLog:D *:S
+# Cordova 4
+adb logcat chromium:D SystemWebViewClient:D *:S
 ```
 
 
