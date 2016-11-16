@@ -19,7 +19,7 @@ Alternativ hat sich das [CORS-Plugin für Chrome (https://chrome.google.com/webs
 
 ### ios
 ```
-sh script/fullbuild.sh ios
+sh script/fullbuild.sh ios build
 ```
 Es wird eine Apple Developer ID benötigt um die Applikation auf einem Testgerät laufen zu lassen.
 
@@ -28,7 +28,7 @@ In Xcode kann das erstellte Projekt (unter _platforms > ios > Mobile.UP.xcodepro
 
 ### android
 
-Möglicherweise muss zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html) (target 19) installiert werden (unter OSX am einfachsten mit homebrew `brew install ant` und `brew install android-sdk`)
+Möglicherweise müssen zuvor [ant](http://ant.apache.org/manual/install.html) und [android sdk](https://developer.android.com/sdk/installing/index.html) (target 23) installiert werden (unter OSX am einfachsten mit homebrew `brew install ant` und `brew install android-sdk`)
 
 ```
 sh script/fullbuild.sh android
@@ -37,26 +37,15 @@ sh script/fullbuild.sh android
 Soll die Applikation auf einem Gerät ausgeführt werden muss dieses vor dem fullbuild angeschlossen werden.
 Ansonsten kann auch ein Android Virtual Device [avd](http://developer.android.com/tools/devices/managing-avds.html) erstellt werden.
 
-### Bei tiefgreifenden Änderungen
-
-zB Plugins hinzufügen
+Um die Javascript Console auf einem Gerät ansehen zu können:
 ```
-phonegap run android
-sh script\fullbuild android
+sh script/debug-android.sh
 ```
-
-Um javascript Console auf Gerät ansehen zu können:
-```
-adb logcat CordovaLog:D *:S
-# Cordova 4
-adb logcat chromium:D SystemWebViewClient:D *:S
-```
-
 
 
 ## Entwicklung zur Releaseversion
 
-Die Anleitung ist auf PhoneGap 3.6.0-0.21.19 ausgelegt. Siehe auch http://www.adamwadeharris.com/sign-publish-phonegap-app-google-play-store-windows/
+Die Anleitung ist auf Cordova 6.4.0 und Windows 10 ausgelegt. Siehe auch http://www.adamwadeharris.com/sign-publish-phonegap-app-google-play-store-windows/
 ```
 #
 # 1. Keystore aus dem SVN laden
@@ -64,41 +53,36 @@ Die Anleitung ist auf PhoneGap 3.6.0-0.21.19 ausgelegt. Siehe auch http://www.ad
 [...]/GoesslerApp/up-release-key.keystore
 Passwort bei Alex oder Hendrik erfragen
 #
-# 2. In platforms/android die Datei ant.properties anlegen mit folgendem Inhalt
+# 2. In der Datei platforms/release-signing.properties den key.store anpassen
 #
 key.store=/path/to/keystore/up-release-key.keystore
 key.alias=\/my-release-key
 #
 # 3. App bauen, dabei unbedingt darauf achten, dass vorher alle Plugins hinzugefügt wurden (fullbuild)!
 #
-phonegap build android
+sh script\fullbuild.sh android build
 #
 # 4. Release bauen und ggf. Passwort eingeben
 #
-cd platforms/android
-ant release
+sh script\release-android.sh
 #
 # 5. In das Release-Verzeichnis wechseln
 #
-cd bin
+cd platforms\android\build\outputs\apk
 #
 # 6. Fertig! MobileUP-release.apk kann jetzt installiert / veröffentlicht werden
 #
-adb install MobileUP-release.apk
+adb install android-release.apk
 
 #
-# 7. Optional (Sign In Release Mode)
+# Wer manuell signieren möchte, tut dies mit
 #
-jarsigner -verbose -keystore <keystore> MobileUP-release-unsigned.apk <alias>
-
-#
-# 8 Zipalign
-#
-zipalign -v 4 MobileUP-release-unsigned.apk MobileUP.apk
+jarsigner -verbose -keystore <keystore> android-release-unaligned.apk /my-release-key
+zipalign -v 4 android-release-unaligned.apk android-release.apk
 
 ```
 
-Falls es beim 4. Schritt eine Fehlermeldung gibt, dass sdk.dir nicht gesetzt ist, hilft es, eine Systemvariable ANDROID_HOME anzulegen, die auf das Android-SDK zeigt. Bei mir sah das dann so aus:
+Falls es beim 3. oder 4. Schritt eine Fehlermeldung gibt, dass sdk.dir nicht gesetzt ist, hilft es, eine Systemvariable ANDROID_HOME anzulegen, die auf das Android-SDK zeigt. Bei mir sah das dann so aus:
 ```
 ANDROID_HOME C:\Program Files (x86)\Android\android-sdk
 ```
@@ -110,4 +94,4 @@ Bei mir war danach außerdem ein Neustart nötig.
 
 # Plugins
 
-Eine aktuelle Übersicht der aktuell verwendeten Plugins lässt sich unter [script/add-plugins.sh](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/script/add-plugins.sh) einsehen.
+Eine aktuelle Übersicht der aktuell verwendeten Plugins lässt sich in der [config.xml](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/config.xml) einsehen.
