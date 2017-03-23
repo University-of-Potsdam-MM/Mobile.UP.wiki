@@ -83,3 +83,8 @@ Download über http://dev.jtsage.com/jQM-DateBox/builder/ mit den Optionen _jQM 
 | Underscore.js | http://underscorejs.org | 1.8.3 | MIT | http://spdx.org/licenses/MIT |
 
 ### Tools
+
+| Name | URL | Version | Lizenz | Lizenz-URL |
+|------|-----|---------|--------|------------|
+| plist | https://www.npmjs.com/package/plist | - | MIT | http://spdx.org/licenses/MIT |
+| requirejs | https://www.npmjs.com/package/requirejs | - | MIT | http://spdx.org/licenses/MIT |
