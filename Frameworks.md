@@ -61,4 +61,25 @@ Download über http://dev.jtsage.com/jQM-DateBox/builder/ mit den Optionen _jQM 
 
 ### Javascript
 
+| Name | URL | Version | Lizenz | Lizenz-URL |
+|------|-----|---------|--------|------------|
+| URI.js | https://medialize.github.io/URI.js/ | 1.14.1 | MIT / GPL v3 | http://www.opensource.org/licenses/mit-license / http://opensource.org/licenses/GPL-3.0 |
+| punycode.js | https://mths.be/punycode | 1.2.3 | MIT / GPL | http://mths.be/mit / http://mths.be/gpl |
+| backbone.fetch-cache | https://github.com/mrappleton/backbone-fetch-cache.git | 1.4.1 | MIT | http://spdx.org/licenses/MIT |
+| Backbone.js | http://backbonejs.org/ | 1.1.2 | MIT | http://spdx.org/licenses/MIT |
+| BackboneMVC | http://chance-an.github.io/backbone-mvc/ | 1.1.0 | LGPL v3 or later | https://opensource.org/licenses/LGPL-3.0 |
+| FastClick | https://github.com/ftlabs/fastclick | 1.0.3 | MIT | http://spdx.org/licenses/MIT |
+| Hammer.JS | http://hammerjs.github.io/ | 2.0.4 | MIT | http://spdx.org/licenses/MIT |
+| i18next | http://i18next.com | 1.11.2 | MIT | http://spdx.org/licenses/MIT |
+| JTSage-DateBox | https://github.com/jtsage/jquery-mobile-datebox | - | CC 3.0 Attribution | https://creativecommons.org/licenses/by/3.0/ |
+| jQuery JavaScript Library | http://jquery.com/ | 2.1.4 | MIT | http://spdx.org/licenses/MIT |
+| jQuery Mobile | http://jquerymobile.com | 1.4.3 | MIT | http://spdx.org/licenses/MIT |
+| moment.js | http://momentjs.com | 2.13.0 | MIT | http://spdx.org/licenses/MIT |
+| opening_hours.js | https://github.com/opening-hours/opening_hours.js/ | - | LGPL-3.0 | https://opensource.org/licenses/LGPL-3.0 |
+| Q | https://github.com/kriskowal/q | - | MIT und MIT X und Apache License, Version 2.0 | http://spdx.org/licenses/MIT und http://www.opensource.org/licenses/mit-license.html und http://www.apache.org/licenses/LICENSE-2.0 |
+| RequireJS | http://github.com/jrburke/requirejs | 2.1.11 | MIT / new BSD | http://spdx.org/licenses/MIT / https://opensource.org/licenses/BSD-3-Clause |
+| SunCalc | https://github.com/mourner/suncalc | - | BSD 2-clause "Simplified" License | https://opensource.org/licenses/BSD-2-Clause |
+| underscore-string | https://github.com/epeli/underscore.string | 2.3.0 | MIT | http://spdx.org/licenses/MIT |
+| Underscore.js | http://underscorejs.org | 1.8.3 | MIT | http://spdx.org/licenses/MIT |
+
 ### Tools
