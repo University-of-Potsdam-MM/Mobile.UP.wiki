@@ -1,12 +1,10 @@
-# OAuth und SSO
-
-## Was macht die RWTH Aachen?
+# Was macht die RWTH Aachen?
 
 aus [Shibboleth & OAuth2 für die Autorisierung von Apps](https://www.dfn.de/fileadmin/3Beratung/Betriebstagungen/bt60/1-aai_Marius_Politze-App.pdf) und [Authentifizierungs- und Autorisierungsschnittstelle für (mobile) Geräte als Komponente des RWTH-IdMs](https://www.zki.de/fileadmin/zki/Arbeitskreise/VD/Protokolle/2015-10-01/Authentifizierungs-_und_Autorisierungsschnittstelle_fuer__mobile__Geraete_als_Komponente_des_RWTH-IdMs.pdf): RWTH Aachen verwendet Shibboleth.
 
 Eine gute Übersicht über bestehende Systeme und Einsatzmöglichkeiten bietet [Sicherheit für Web-Anwendungen mit SAML2 und OAuth2](https://www.hochschulverwaltung.de/tagung/2017/folien/82_IdM-und-FIdM.pdf). Dort wird auch auf das [OpenID-Connect-Plugin (kurz OIDC) für Shibboleth](https://github.com/uchicago/shibboleth-oidc) hingewiesen. Das Plugin setzt intern auf MITREid Connect, das auch weiter unten aufgelistet ist.
 
-## Selber bauen
+# Selber bauen
 
 [Diese Übersicht](https://oauth.net/code/) bietet Server-Bibliotheken und -Produkte in den folgenden Sprachen:
  * Java
@@ -19,7 +17,7 @@ Eine gute Übersicht über bestehende Systeme und Einsatzmöglichkeiten bietet [
  * Go
  * C
 
-### Bestehende Server
+## Bestehende Server
 
  * [gluu "The only fully supported Shibboleth (SAML) & OAuth2 server"](https://www.gluu.org/shibboleth-idp/)
  * [OAuth2 using IITB LDAP](https://gymkhana.iitb.ac.in/sso/)
@@ -30,7 +28,7 @@ Eine gute Übersicht über bestehende Systeme und Einsatzmöglichkeiten bietet [
  * [OAuth Authorization as a Service](https://github.com/OAuth-Apis/apis)
  * [node-oauth20-provider](https://github.com/t1msh/node-oauth20-provider)
 
-### Java-Bibliotheken
+## Java-Bibliotheken
 
  * [Apache Oltu](http://oltu.apache.org/)
  * [Spring Security OAuth](https://projects.spring.io/spring-security-oauth/)
