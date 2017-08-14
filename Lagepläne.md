@@ -1,3 +1,9 @@
+# Hilfreiche Tools
+- https://jsonformatter.org/
+- http://geojsonlint.com/
+- https://www.doogal.co.uk/polylines.php
+
+
 # Google Maps JavaScript API Version 3
 
 
