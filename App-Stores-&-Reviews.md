@@ -1,0 +1,2 @@
+## Google Playstore
+Google bietet an neue Rezensionen per Mail zu erhalten, siehe dazu [https://support.google.com/googleplay/android-developer/answer/138230?hl=de](https://support.google.com/googleplay/android-developer/answer/138230?hl=de) "Für Benachrichtigungen über Rezensionen anmelden". Da wir nur selten in den Play Store sehen, sollte das mindestens einer im Team umsetzen, um schnell über Probleme benachrichtigt zu werden.
