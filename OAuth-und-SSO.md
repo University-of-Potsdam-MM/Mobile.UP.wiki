@@ -19,14 +19,20 @@ Eine gute Übersicht über bestehende Systeme und Einsatzmöglichkeiten bietet [
 
 ## Bestehende Server
 
- * [gluu "The only fully supported Shibboleth (SAML) & OAuth2 server"](https://www.gluu.org/shibboleth-idp/)
+Zertifizierte Anbieter finden sich [hier](https://openid.net/certification/).
+
+
  * [OAuth2 using IITB LDAP](https://gymkhana.iitb.ac.in/sso/)
  * [OAuth2 using WSO2 Identity Server](http://wso2.com/library/articles/2014/02/securing-your-web-service-with-oauth2-using-wso2-identity-server-1/)
  * [Tyk Open Source API Gateway](https://tyk.io/docs/tyk-identity-broker/social-examples/generate-an-oauth-token-using-ldap/)
  * [ForgeRock OpenAM und OAuth2](https://www.forgerock.com/blog/oauth2/)
+ * [node-oauth20-provider](https://github.com/t1msh/node-oauth20-provider)
+
+### Engere Auswahl
+
  * [MITREid Connect als Java WebApp](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server/wiki), für LDAP siehe [hier](https://github.com/mitreid-connect/ldap-openid-connect-server)
  * [OAuth Authorization as a Service](https://github.com/OAuth-Apis/apis)
- * [node-oauth20-provider](https://github.com/t1msh/node-oauth20-provider)
+ * [gluu "The only fully supported Shibboleth (SAML) & OAuth2 server"](https://github.com/GluuFederation)
 
 ## Java-Bibliotheken
 
