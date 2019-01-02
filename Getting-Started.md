@@ -80,6 +80,10 @@ Außerdem kann es passieren, dass im 6. Schritt zipalign nicht gefunden wird. Hi
 ```
 Bei mir war danach außerdem ein Neustart nötig.
 
+### iOS
+Für den Build auf iOS ggf. das Legacy Build System wechseln.
+Siehe https://stackoverflow.com/questions/52426643/missing-provisioning-profile-apps-must-contain-a-provisioning-profile-in-a-file
+
 # Plugins
 
 Eine aktuelle Übersicht der aktuell verwendeten Plugins lässt sich in der [config.xml](https://github.com/University-of-Potsdam-MM/UP.App/blob/master/config.xml) einsehen.
