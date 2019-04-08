@@ -27,6 +27,11 @@ cordova plugin list
 cordova plugin remove cordova-plugin-ionic-keyboard
 ``` 
 
+#### Probleme mit Node-SASS:
+- siehe https://github.com/sass/node-sass/issues/1098
+```
+sudo npm install -g --unsafe-perm node-sass
+```
 
 
 
