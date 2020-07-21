@@ -1,26 +1,32 @@
 # Mobile.UP-Wiki
 
-# Funktionsübersicht
+Dieses Wiki erklärt die Funktionen der Anwendung und wie diese weiterentwickelt werden kann.
 
-| Funktion        | Status | Schnittstelle |
-| ------------- |-------------|-------------|
-| Neuigkeiten | fertiggestellt | RSS |
-| Veranstaltungen | in Entwicklung | RSS |
-| Vorlesungsverzeichnis | fertiggestellt | pulsAPI |
-| Leistungsübersicht | fertiggestellt | pulsAPI |
-| Moodle | fertiggestellt | Moodle-Webservice |
-| Lagepläne | fertiggestellt | Google Maps |
-| Raumbelegung | fertiggestellt | roomsAPI |
-| Öffnungszeiten| fertiggestellt | JSON |
-| Bus & Bahn | fertiggestellt | VBB |
-| Mensen & Speisepläne | fertiggestellt | mensaAPI |
-| Notrufnummern | fertiggestellt | JSON |
-| Hochschulsport | fertiggestellt | Seitenverlinkung |
-| [[Bibliothekssuche]] | fertiggestellt | SRU, DAIA |
-| Impressum | fertiggestellt | - |
-| Authentifzierung | fertiggestellt | Moodle-Webservice |
+## Funktionsübersicht
 
+Es folgt eine Übersicht der Funktionen der Anwendung:
+
+| Funktion                        | Page              | Evtl. genutzte Schnittstelle |
+| ------------------------------- | ----------------- | ---------------------------- |
+| Neuigkeiten und Veranstaltungen | NewsPage          | events- & newsAPI (RSS-Feed) |
+| Vorlesungsverzeichnis           | LecturesPage      | pulsAPI                      |
+| Leistungsübersicht              | GradesPage        | pulsAPI                      |
+| Lagepläne                       | CampusMapPage     | Leaflet, mapsAPI (JSON-File) |
+| Raumbelegung                    | RoomPlanPage      | roomsAPI                     |
+| Öffnungszeiten                  | OpeningsHoursPage | openingsAPI                  |
+| Bus & Bahn                      | TransportPage     | transportAPI (VBB)           |
+| Mensen & Speisepläne            | MensaPage         | mensaAPI                     |
+| Personensuche                   | PersonSearchPage  | personsAPI                   |
+| Notrufnummern                   | EmergencyPage     | emergencyAPI (JSON-File)     |
+| Bibliothekssuche                | LibraryPage       | SRU, DAIA                    |
+| Authentifizierung               | LoginPage         | Moodle-Webservice            |
+| Feedback                        | FeedbackPage      | loggingAPI                   |
+| Stundenplan                     | TimetablePage     | pulsAPI                      |
+| Einstellungen                   | SettingsPage      | -                            |
+| Impressum                       | ImpressumPage     | -                            |
+| Moodle                          | -                 | Seitenverlinkung             |
+| Hochschulsport                  | -                 | Seitenverlinkung             |
 
 ## Entwicklung
 
-siehe [hier](https://github.com/University-of-Potsdam-MM/UP.App/wiki/Getting-Started)
+Die Entwicklung der Anwendung wird auf [dieser Seite](https://github.com/University-of-Potsdam-MM/UP.App/wiki/Entwicklung) genauer erklärt.

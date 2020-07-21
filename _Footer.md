@@ -1,1 +1,1 @@
-[eLiS-Projekt](elis.uni-potsdam.de)
+[eLiS-Projekt](https://www.uni-potsdam.de/de/elis/uebersicht)
