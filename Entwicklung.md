@@ -1,0 +1,103 @@
+# Entwicklung der Anwendung
+
+## Aufsetzen der Entwicklungsumgebung und Ausführung
+
+Für die Entwicklung der Anwendung werden verschiedene Komponenten benötigt:
+
+- eine [Node und NPM-Installation](https://www.npmjs.com/get-npm) (Es ist zu enmpfehlen, dieses unter einem 
+Unix-Betriebssystem nicht als root zu installieren, [siehe hier](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md))
+- Ionic & Cordova
+    `$ npm install -g cordova ionic`
+- eine [Android](https://developer.android.com/studio) oder [iOS](https://developer.apple.com/xcode/ide/) Entwicklungsumgebung 
+
+Die Entwicklungsumgebung kann dann wie folgt aufgesetzt werden:
+
+(1) Klonen des Projekts
+```shell script
+$ git clone https://github.com/University-of-Potsdam-MM/Mobile.UP.git
+```
+
+(2) Einrichten der verwendeten Submodule
+```shell script
+$ git submodule update --init --recursive
+```
+
+(3) Installieren der Abhängigkeiten
+```shell script
+$ npm install
+```
+
+(4) Ausführen der Anwendung mit Entwicklungsserver
+```shell script
+$ ionic serve
+```
+
+## Hinzufügen einer neuen Page
+
+Für das Hinzufügen einer Page sollte am besten das `ionic-cli` verwendet werden:
+
+```shell script
+$ cd src/app/pages
+$ ionic g page MyNewPage
+```
+
+Die Page `MyNewPage` wird dadurch im Verzeichnis `src/app/pages/my-new-page` erstellt. Außerdem wird in der Datei 
+`app-routing.module.ts` ein neues Element für die erstellte Page hinzugefügt:
+
+```typescript
+  {
+    path: 'my-new-page',
+    loadChildren: () => import('./pages/my-new-page/my-new-page.module').then( m => m.MyNewPagePageModule)
+  }
+```
+ 
+Damit die neue Page in der Anwendung verwendet wird, muss diese noch in der Datei `src/assets/config.json` unter 
+`"modules"` eingetragen werden. Ansonsten würde diese nicht in der `HomePage` dargestellt werden und wäre daher auch 
+nicht benutzbar. In der `config.json` muss also noch folgender Eintrag erstellt werden:
+
+```json
+{
+    ...
+     "modules": {
+        ...
+        "my-new-page": {
+          "componentName": "my-new-page",
+          "icon": "rocket",
+          "selected": false
+        },
+        ...
+    ...
+}
+```
+
+Der `componentName` muss dabei dem `path` aus dem Eintrag in der Datei `app-routing.module.ts` entsprechen.
+
+Die Page ist nun in der Anwendung verfügbar.
+
+## AbstractPage
+
+Einige oft genutzte Funktionen wurden in eine [`AbstractPage`](https://github.com/University-of-Potsdam-MM/Mobile.UP/blob/master/src/app/lib/abstract-page.ts) 
+ausgelagert, um unnötige Wiederholungen zu vermeiden. Für die Verwendung dieser `AbstractPage` muss eine beliebige Page 
+bzw. Komponente lediglich diese `AbstractPage` *extenden*. Dadurch kann direkt auf die Methoden und Attribute der 
+`AbstractPage` zugegriffen werden:
+
+```typescript
+@Component({
+  selector: 'app-my-new-page',
+  templateUrl: './my-new-page.page.html',
+  styleUrls: ['./my-new-page.page.scss'],
+})
+export class MyNewPage extends AbstractPage implements OnInit {
+
+  constructor() {
+    super({ requireNetwork: true });
+  }
+  
+  ngOnInit() {
+    // der config-service kann durch die AbstractPage direkt verwendet werden
+    console.log(this.config.appVersion)
+  }
+}
+```
+
+## Deployment
