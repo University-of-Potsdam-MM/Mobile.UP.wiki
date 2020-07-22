@@ -1,5 +1,3 @@
-# Entwicklung der Anwendung
-
 ## Aufsetzen der Entwicklungsumgebung und Ausführung
 
 Für die Entwicklung der Anwendung werden verschiedene Komponenten benötigt:
@@ -41,8 +39,7 @@ $ cd src/app/pages
 $ ionic g page MyNewPage
 ```
 
-Die Page `MyNewPage` wird dadurch im Verzeichnis `src/app/pages/my-new-page` erstellt. Außerdem wird in der Datei 
-`app-routing.module.ts` ein neues Element für die erstellte Page hinzugefügt:
+Die Page `MyNewPage` wird dadurch im Verzeichnis `src/app/pages/my-new-page` erstellt. Außerdem wird in der Datei `src/app/app-routing.module.ts` ein neues Element für die erstellte Page hinzugefügt:
 
 ```typescript
   {
@@ -50,23 +47,18 @@ Die Page `MyNewPage` wird dadurch im Verzeichnis `src/app/pages/my-new-page` ers
     loadChildren: () => import('./pages/my-new-page/my-new-page.module').then( m => m.MyNewPagePageModule)
   }
 ```
- 
-Damit die neue Page in der Anwendung verwendet wird, muss diese noch in der Datei `src/assets/config.json` unter 
-`"modules"` eingetragen werden. Ansonsten würde diese nicht in der `HomePage` dargestellt werden und wäre daher auch 
-nicht benutzbar. In der `config.json` muss also noch folgender Eintrag erstellt werden:
+
+Damit die neue Page in der Anwendung verwendet wird, muss diese noch in der Datei `src/assets/config.json` unter `"modules"` eingetragen werden. Ansonsten würde diese nicht in der `HomePage` dargestellt werden und wäre daher auch nicht benutzbar. In der `src/assets/config.json` muss also noch folgender Eintrag erstellt werden:
 
 ```json
 {
-    ...
      "modules": {
-        ...
         "my-new-page": {
           "componentName": "my-new-page",
           "icon": "rocket",
           "selected": false
         },
-        ...
-    ...
+     }
 }
 ```
 
@@ -74,11 +66,16 @@ Der `componentName` muss dabei dem `path` aus dem Eintrag in der Datei `app-rout
 
 Die Page ist nun in der Anwendung verfügbar.
 
+Eine Page ist im Grunde eine Angular-Component und besteht daher aus:
+
+- Component  (`my-new-page.page.ts`): Hier befindet sich die Logik (Code) der Page an sich.
+- Template (`my-new-page.page.html`): Hier wird mittels HTML das Aussehen der Page definiert.
+- Style (`my-new-page.page.scss`): Hier werden Styles definiert, die nur für diese Page gelten.
+- Module ( `my-new-page.module.ts`): Die Module-Datei fasst die Bestandteile der Page zu einem Modull zusammen und importiert außerdem Abhängigkeiten aus dem Hauptmodul der Anwendung.
+
 ## AbstractPage
 
-Einige oft genutzte Funktionen wurden in eine [`AbstractPage`](https://github.com/University-of-Potsdam-MM/Mobile.UP/blob/master/src/app/lib/abstract-page.ts) 
-ausgelagert, um unnötige Wiederholungen zu vermeiden. Für die Verwendung dieser `AbstractPage` muss eine beliebige Page 
-bzw. Komponente lediglich diese `AbstractPage` *extenden*. Dadurch kann direkt auf die Methoden und Attribute der 
+Einige oft genutzte Funktionen wurden in eine [`AbstractPage`](https://github.com/University-of-Potsdam-MM/Mobile.UP/blob/master/src/app/lib/abstract-page.ts) ausgelagert, um unnötige Wiederholungen zu vermeiden. Für die Verwendung dieser `AbstractPage` muss eine beliebige Page bzw. Komponente lediglich diese `AbstractPage` *extenden*. Dadurch kann direkt auf die Methoden und Attribute der 
 `AbstractPage` zugegriffen werden:
 
 ```typescript
@@ -114,8 +111,7 @@ $ ionic cordova prepare browser
 $ ionic cordova build browser --prod --release
 ```
 
-Die Produktivversion befindet sich nun im Verzeichnis `platforms/browser/www`. Diese Dateien müssen über einen Webserver
-bereitgestellt werden.
+Die Produktivversion befindet sich nun im Verzeichnis `platforms/browser/www`. Diese Dateien müssen über einen Webserver bereitgestellt werden.
 
 ### Android
 
