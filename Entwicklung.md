@@ -101,3 +101,41 @@ export class MyNewPage extends AbstractPage implements OnInit {
 ```
 
 ## Deployment
+
+Die Anwendung kann auf mehrere Weisen produktiv deployed werden. In jedem Szenario kommt dafür das `ionic-cli` zum Einsatz.
+
+### Browser
+
+Für die Erstellung eines Browser-Releases folgendes ausführen:
+
+```shell script
+$ ionic cordova platform add browser
+$ ionic cordova prepare browser
+$ ionic cordova build browser --prod --release
+```
+
+Die Produktivversion befindet sich nun im Verzeichnis `platforms/browser/www`. Diese Dateien müssen über einen Webserver
+bereitgestellt werden.
+
+### Android
+
+Für die Erstellung eines Android-Releases folgendes ausführen:
+
+```shell script
+$ ionic cordova platform add android
+$ ionic cordova prepare android
+$ ionic cordova build android --prod --release
+$ zipalign -v 4 platforms/android/app/build/outputs/apk/release/app-release-unsigned.apk MobileUP-unsigned.apk
+# Für den folgenden Schritt muss eine Keystore-Datei $KEYSTORE vorhanden sowie deren Passwort $KEYSTORE_PASS bekannt sein
+$ jarsigner -verbose \
+            -sigalg SHA1withRSA \
+            -digestalg SHA1 -keystore $KEYSTORE \
+            -storepass:env $KEYSTORE_PASS \
+            MobileUP-unsigned.apk \
+            /my-release-key
+$ zipalign -v 4 MobileUP-unsigned.apk MobileUP.apk
+```
+
+Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore o.ä.
+
+### iOS
