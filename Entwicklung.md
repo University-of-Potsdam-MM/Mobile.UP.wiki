@@ -4,15 +4,16 @@ Für die Entwicklung der Anwendung werden verschiedene Komponenten benötigt:
 
 - eine [Node und NPM-Installation](https://www.npmjs.com/get-npm) (Es ist zu enmpfehlen, dieses unter einem 
 Unix-Betriebssystem nicht als root zu installieren, [siehe hier](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md))
-- Ionic & Cordova
+- [Ionic](https://ionicframework.com/docs) & [Cordova](https://cordova.apache.org/#getstarted)
     `$ npm install -g cordova ionic`
-- eine [Android](https://developer.android.com/studio) oder [iOS](https://developer.apple.com/xcode/ide/) Entwicklungsumgebung 
+- eine [Android](https://developer.android.com/studio) oder [iOS](https://developer.apple.com/xcode/ide/) Entwicklungsumgebung2
 
 Die Entwicklungsumgebung kann dann wie folgt aufgesetzt werden:
 
 (1) Klonen des Projekts
 ```shell script
 $ git clone https://github.com/University-of-Potsdam-MM/Mobile.UP.git
+$ cd Mobile.UP
 ```
 
 (2) Einrichten der verwendeten Submodule
@@ -25,9 +26,15 @@ $ git submodule update --init --recursive
 $ npm install
 ```
 
-(4) Ausführen der Anwendung mit Entwicklungsserver
+(4) Ausführen der Anwendung lokal mit Entwicklungsserver
 ```shell script
 $ ionic serve
+```
+
+(5) Ausführen der Anwendung auf einem physisch vorhandenem Gerät
+
+```shell script
+$ ionic cordova run {android,ios}
 ```
 
 ## Hinzufügen einer neuen Page
@@ -126,7 +133,7 @@ $ zipalign -v 4 platforms/android/app/build/outputs/apk/release/app-release-unsi
 $ jarsigner -verbose \
             -sigalg SHA1withRSA \
             -digestalg SHA1 -keystore $KEYSTORE \
-            -storepass:env $KEYSTORE_PASS \
+            -storepass:env KEYSTORE_PASS \
             MobileUP-unsigned.apk \
             /my-release-key
 $ zipalign -v 4 MobileUP-unsigned.apk MobileUP.apk
