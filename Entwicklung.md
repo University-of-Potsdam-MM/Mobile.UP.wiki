@@ -142,3 +142,25 @@ $ zipalign -v 4 MobileUP-unsigned.apk MobileUP.apk
 Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore o.ä.
 
 ### iOS
+
+Für die Erstellung eines iOS-Releases folgendes ausführen:
+
+```shell script
+$ rm -rf $PWD/platforms/ios
+$ ionic cordova platform add ios
+$ ionic cordova prepare ios
+$ ionic cordova build ios --prod --release
+$ xcodebuild -workspace $PWD/platforms/ios/Mobile.UP.xcworkspace \
+             -scheme Mobile.UP \
+             -sdk iphoneos \
+             -configuration AppStoreDistribution archive \
+             -archivePath $PWD/platforms/ios/archive/Mobile.UP.xcarchive
+# Für den folgenden Schritt muss die exportOptions.plist vorhanden sein und sich ein Apple Distribution Certificate in der Mac Keychain befinden 
+$ xcodebuild -exportArchive \
+             -archivePath $PWD/platforms/ios/archive/Mobile.UP.xcarchive \
+             -exportOptionsPlist exportOptions.plist \
+             -exportPath $PWD/platforms/ios/ipa \
+             -allowProvisioningUpdates
+# $USERNAME ist die Apple-ID und $APP-SPECIFIC-PASSWORD ist ein anwendungsspezifisches Passwort, was unter appleid.apple.com erstellt werden kann
+$ xcrun altool --upload-app -f $PWD/platforms/ios/ipa/Mobile.UP.ipa -u $USERNAME -p @keychain:xcrun-altool
+```
