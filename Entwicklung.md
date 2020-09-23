@@ -143,10 +143,24 @@ Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore
 
 ### iOS
 
-Für die Erstellung eines iOS-Releases folgendes ausführen:
+#### Voraussetzungen
+```shell script
+* Apple ID mit entsprechend ausreichenden Rechten
+* Keychain: gültiges Apple Distribution Certificate
+* Keychain: gültiges anwendungsspezifisches Passwort (siehe unten)
+```
+#### (einmalig pro Mac pro Apple ID) Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
+Ein anwendungsspezifisches Passwort kann unter `appleid.apple.com` erstellt werden.
+
+Das anwendungsspezifischen Passwortes wird dann in der macOS Keychain gespeichert:
+```shell script
+$ xcrun altool --store-password-in-keychain-item "xcrun-upload-app" -u $YOUR-APPLE-ID-EMAIL -p $YOUR-APP-SPECIFIC-PASSWORD
+```
+
+#### Für die Erstellung eines iOS-Releases folgendes ausführen:
 
 ```shell script
-$ rm -rf $PWD/platforms/ios
+$ rm -rf $PWD/platforms/ios_build
 $ ionic cordova platform add ios
 $ ionic cordova prepare ios
 $ ionic cordova build ios --prod --release
@@ -154,13 +168,13 @@ $ xcodebuild -workspace $PWD/platforms/ios/Mobile.UP.xcworkspace \
              -scheme Mobile.UP \
              -sdk iphoneos \
              -configuration AppStoreDistribution archive \
-             -archivePath $PWD/platforms/ios/archive/Mobile.UP.xcarchive
+             -archivePath $PWD/platforms/ios_build/archive/Mobile.UP.xcarchive
 # Für den folgenden Schritt muss die exportOptions.plist vorhanden sein und sich ein Apple Distribution Certificate in der Mac Keychain befinden 
 $ xcodebuild -exportArchive \
-             -archivePath $PWD/platforms/ios/archive/Mobile.UP.xcarchive \
+             -archivePath $PWD/platforms/ios_build/archive/Mobile.UP.xcarchive \
              -exportOptionsPlist exportOptions.plist \
-             -exportPath $PWD/platforms/ios/ipa \
+             -exportPath $PWD/platforms/ios_build/ipa \
              -allowProvisioningUpdates
 # $USERNAME ist die Apple-ID und $APP-SPECIFIC-PASSWORD ist ein anwendungsspezifisches Passwort, was unter appleid.apple.com erstellt werden kann
-$ xcrun altool --upload-app -f $PWD/platforms/ios/ipa/Mobile.UP.ipa -u $USERNAME -p @keychain:xcrun-altool
+$ xcrun altool --upload-app -f $PWD/platforms/ios_newbuild/ipa/Mobile.UP.ipa -u $USERNAME -p @keychain:xcrun-upload-app
 ```
