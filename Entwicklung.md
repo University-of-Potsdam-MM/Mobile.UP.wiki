@@ -148,6 +148,7 @@ Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore
 * Apple ID mit entsprechend ausreichenden Rechten
 * Keychain: gültiges Apple Distribution Certificate
 * Keychain: gültiges anwendungsspezifisches Passwort (siehe unten)
+* ExportOptions.plist im Projektordner
 ```
 #### (einmalig pro Mac pro Apple ID) Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
 Ein anwendungsspezifisches Passwort kann unter `appleid.apple.com` erstellt werden.
@@ -164,17 +165,18 @@ $ rm -rf $PWD/platforms/ios_build
 $ ionic cordova platform add ios
 $ ionic cordova prepare ios
 $ ionic cordova build ios --prod --release
+# Nach dem erstmaligen Bauen eines iOS-Builds muss Mobile.UP.xcworkspace in Xcode geöffnet werden
+# Dort muss unter Signing & Capabilities das Development Team 'Uni Potsdam' ausgewählt werden
+# Ich habe bisher keinen Weg gefunden, das über das CLI zu regeln
 $ xcodebuild -workspace $PWD/platforms/ios/Mobile.UP.xcworkspace \
              -scheme Mobile.UP \
              -sdk iphoneos \
              -configuration AppStoreDistribution archive \
              -archivePath $PWD/platforms/ios_build/archive/Mobile.UP.xcarchive
-# Für den folgenden Schritt muss die exportOptions.plist vorhanden sein und sich ein Apple Distribution Certificate in der Mac Keychain befinden 
 $ xcodebuild -exportArchive \
              -archivePath $PWD/platforms/ios_build/archive/Mobile.UP.xcarchive \
              -exportOptionsPlist exportOptions.plist \
              -exportPath $PWD/platforms/ios_build/ipa \
              -allowProvisioningUpdates
-# $USERNAME ist die Apple-ID und $APP-SPECIFIC-PASSWORD ist ein anwendungsspezifisches Passwort, was unter appleid.apple.com erstellt werden kann
-$ xcrun altool --upload-app -f $PWD/platforms/ios_newbuild/ipa/Mobile.UP.ipa -u $USERNAME -p @keychain:xcrun-upload-app
+$ xcrun altool --upload-app -f $PWD/platforms/ios_build/ipa/Mobile.UP.ipa -u $YOUR-APPLE-ID-EMAIL -p @keychain:xcrun-upload-app
 ```
