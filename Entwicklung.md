@@ -146,14 +146,14 @@ Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore
 #### Voraussetzungen
 ```shell script
 * Apple ID mit entsprechend ausreichenden Rechten
-* Keychain: gültiges Apple Distribution Certificate
-* Keychain: gültiges anwendungsspezifisches Passwort (siehe unten)
+* macOS Keychain: gültiges Apple Distribution Certificate
+* macOS Keychain: gültiges anwendungsspezifisches Passwort (siehe unten)
 * ExportOptions.plist im Projektordner
 
-# Außerdem: die Versionsnummer muss höher sein als die aktuell im App Store verfügbare Version
-# Außerdem: die Buildnummer muss höher sein als die des zuletzt hochgeladenen Builds
+# Außerdem: die Versionsnummer der App muss höher sein als die aktuell im App Store verfügbare Version
+# Außerdem: die Buildnummer der App muss höher sein als die des zuletzt hochgeladenen Builds
 ```
-#### (einmalig pro Mac pro Apple ID) Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
+#### (einmalig pro Mac) Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
 Ein anwendungsspezifisches Passwort kann unter `appleid.apple.com` erstellt werden.
 
 Das anwendungsspezifischen Passwortes wird dann in der macOS Keychain gespeichert:
@@ -168,9 +168,12 @@ $ rm -rf $PWD/platforms/ios_build
 $ ionic cordova platform add ios
 $ ionic cordova prepare ios
 $ ionic cordova build ios --prod --release
+
 # Nach dem erstmaligen Bauen eines iOS-Builds muss Mobile.UP.xcworkspace in Xcode geöffnet werden
 # Dort muss unter Signing & Capabilities das Development Team 'Uni Potsdam' ausgewählt werden
 # Ich habe bisher keinen Weg gefunden, das über das CLI zu regeln
+
+# Erzeugen des .xcarchive und der .ipa
 $ xcodebuild -workspace $PWD/platforms/ios/Mobile.UP.xcworkspace \
              -scheme Mobile.UP \
              -sdk iphoneos \
@@ -181,7 +184,13 @@ $ xcodebuild -exportArchive \
              -exportOptionsPlist exportOptions.plist \
              -exportPath $PWD/platforms/ios_build/ipa \
              -allowProvisioningUpdates
+
+# Upload zu App Store Connect
 $ xcrun altool --upload-app -f $PWD/platforms/ios_build/ipa/Mobile.UP.ipa \
                -u $YOUR-APPLE-ID-EMAIL \
                -p @keychain:xcrun-upload-app
 ```
+
+Der letzte Befehl lädt den Build zu `App Store Connect (appstoreconnect.apple.com)` hoch. Dort kann der Build dann unter `Meine Apps > Mobile.UP > TestFlight` eingesehen und (nach einer kurzen Bearbeitungszeit) als Testbuild für TestFlight freigegeben werden.
+
+Unter `Meine Apps > Mobile.UP > App Store` kann ein neues Release für den App Store vorbereitet werden. Dort muss der Build dann ausgewählt werden.
