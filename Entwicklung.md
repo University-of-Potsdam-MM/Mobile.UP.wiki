@@ -149,6 +149,9 @@ Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore
 * Keychain: gültiges Apple Distribution Certificate
 * Keychain: gültiges anwendungsspezifisches Passwort (siehe unten)
 * ExportOptions.plist im Projektordner
+
+# Außerdem: die Versionsnummer muss höher sein als die aktuell im App Store verfügbare Version
+# Außerdem: die Buildnummer muss höher sein als die des zuletzt hochgeladenen Builds
 ```
 #### (einmalig pro Mac pro Apple ID) Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
 Ein anwendungsspezifisches Passwort kann unter `appleid.apple.com` erstellt werden.
