@@ -178,5 +178,7 @@ $ xcodebuild -exportArchive \
              -exportOptionsPlist exportOptions.plist \
              -exportPath $PWD/platforms/ios_build/ipa \
              -allowProvisioningUpdates
-$ xcrun altool --upload-app -f $PWD/platforms/ios_build/ipa/Mobile.UP.ipa -u $YOUR-APPLE-ID-EMAIL -p @keychain:xcrun-upload-app
+$ xcrun altool --upload-app -f $PWD/platforms/ios_build/ipa/Mobile.UP.ipa \
+               -u $YOUR-APPLE-ID-EMAIL \
+               -p @keychain:xcrun-upload-app
 ```
