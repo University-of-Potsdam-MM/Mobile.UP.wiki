@@ -153,7 +153,9 @@ Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore
 # Außerdem: die Versionsnummer der App muss höher sein als die aktuell im App Store verfügbare Version
 # Außerdem: die Buildnummer der App muss höher sein als die des zuletzt hochgeladenen Builds
 ```
-#### (einmalig pro Mac, nur zum Upload benötigt) Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
+
+#### Speichern eines anwendungsspezifischen Passwortes in der macOS Keychain
+##### (einmalig pro Mac, nur zum Upload benötigt) 
 Ein anwendungsspezifisches Passwort kann unter `appleid.apple.com` erstellt werden.
 
 Das anwendungsspezifischen Passwortes wird dann in der macOS Keychain gespeichert:
