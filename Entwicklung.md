@@ -145,7 +145,7 @@ Die Datei `MobileUP.apk` ist nun bereit für das Deployment via Google-PlayStore
 
 #### Voraussetzungen
 ```shell script
-* Apple ID mit entsprechend ausreichenden Rechten (+ Login in Xcode)
+* Apple ID mit entsprechend ausreichenden Rechten (+ Xcode-Login)
 * macOS Keychain: gültiges Apple Distribution Certificate
 * macOS Keychain: gültiges anwendungsspezifisches Passwort (siehe unten)
 * ExportOptions.plist im Projektordner
