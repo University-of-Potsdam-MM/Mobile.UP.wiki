@@ -5,7 +5,7 @@ Für die Entwicklung der Anwendung werden verschiedene Komponenten benötigt:
 - eine [Node und NPM-Installation](https://www.npmjs.com/get-npm) (Es ist zu enmpfehlen, dieses unter einem 
 Unix-Betriebssystem nicht als root zu installieren, [siehe hier](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md))
 - [Ionic](https://ionicframework.com/docs) & [Cordova](https://cordova.apache.org/#getstarted)
-    `$ npm install -g cordova ionic`
+    `$ npm install -g cordova @ionic/cli`
 - eine [Android](https://developer.android.com/studio) oder [iOS](https://developer.apple.com/xcode/ide/) Entwicklungsumgebung
 
 Die Entwicklungsumgebung kann dann wie folgt aufgesetzt werden:
