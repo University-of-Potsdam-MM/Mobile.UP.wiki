@@ -34,7 +34,7 @@ $ ionic serve
 (5) Ausführen der Anwendung auf einem physisch vorhandenem Gerät
 
 ```shell script
-$ ionic cordova run {android,ios}
+$ ionic capacitor run {android,ios}
 ```
 
 ## Hinzufügen einer neuen Page
@@ -113,21 +113,17 @@ Die Anwendung kann auf mehrere Weisen produktiv deployed werden. In jedem Szenar
 Für die Erstellung eines Browser-Releases folgendes ausführen:
 
 ```shell script
-$ ionic cordova platform add browser
-$ ionic cordova prepare browser
-$ ionic cordova build browser --prod --release
+$ ionic build --prod
 ```
 
-Die Produktivversion befindet sich nun im Verzeichnis `platforms/browser/www`. Diese Dateien müssen über einen Webserver bereitgestellt werden.
+Die Produktivversion befindet sich nun im Verzeichnis `www`. Diese Dateien müssen über einen Webserver bereitgestellt werden.
 
 ### Android
 
 Für die Erstellung eines Android-Releases folgendes ausführen:
 
 ```shell script
-$ ionic cordova platform add android
-$ ionic cordova prepare android
-$ ionic cordova build android --prod --release
+$ ionic capacitor build android --prod
 $ zipalign -v 4 platforms/android/app/build/outputs/apk/release/app-release-unsigned.apk MobileUP-unsigned.apk
 # Für den folgenden Schritt muss eine Keystore-Datei $KEYSTORE vorhanden sowie deren Passwort $KEYSTORE_PASS bekannt sein
 $ jarsigner -verbose \
@@ -167,9 +163,7 @@ $ xcrun altool --store-password-in-keychain-item "xcrun-upload-app" -u $YOUR-APP
 
 ```shell script
 $ rm -rf $PWD/platforms/ios_build
-$ ionic cordova platform add ios
-$ ionic cordova prepare ios
-$ ionic cordova build ios --prod --release
+$ ionic capacitor build ios --prod
 
 # Nach dem erstmaligen Bauen eines iOS-Builds muss Mobile.UP.xcworkspace in Xcode geöffnet werden
 # Dort muss unter Signing & Capabilities das Development Team 'Uni Potsdam' ausgewählt werden
