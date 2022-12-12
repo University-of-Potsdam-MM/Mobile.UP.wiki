@@ -6,27 +6,33 @@ Dieses Wiki erklärt die Funktionen der Anwendung und wie diese weiterentwickelt
 
 Es folgt eine Übersicht der Funktionen der Anwendung:
 
-| Funktion                        | Page              | Evtl. genutzte Schnittstelle |
-| ------------------------------- | ----------------- | ---------------------------- |
-| HomePage                        | HomePage          | -                            |
-| Neuigkeiten und Veranstaltungen | NewsPage          | events- & newsAPI (RSS-Feed) |
-| Vorlesungsverzeichnis           | LecturesPage      | pulsAPI                      |
-| Leistungsübersicht              | GradesPage        | pulsAPI                      |
-| Lagepläne                       | CampusMapPage     | Leaflet, mapsAPI (JSON-File) |
-| Raumbelegung                    | RoomPlanPage      | roomsAPI                     |
-| Öffnungszeiten                  | OpeningsHoursPage | openingsAPI                  |
-| Bus & Bahn                      | TransportPage     | transportAPI (VBB)           |
-| Mensen & Speisepläne            | MensaPage         | mensaAPI                     |
-| Personensuche                   | PersonSearchPage  | personsAPI                   |
-| Notrufnummern                   | EmergencyPage     | emergencyAPI (JSON-File)     |
-| Bibliothekssuche                | LibraryPage       | SRU, DAIA                    |
-| Authentifizierung               | LoginPage         | Moodle-Webservice            |
-| Feedback                        | FeedbackPage      | loggingAPI                   |
-| Stundenplan                     | TimetablePage     | pulsAPI                      |
-| Einstellungen                   | SettingsPage      | -                            |
-| Impressum                       | ImpressumPage     | -                            |
-| Moodle                          | -                 | Seitenverlinkung             |
-| Hochschulsport                  | -                 | Seitenverlinkung             |
+| Funktion                       | Page               | Evtl. genutzte Schnittstelle |
+| ------------------------------ | ------------------ | ---------------------------- |
+| HomePage                       | HomePage           | -                            |
+| Ab in die Praxis               | PracticePage       | practiceAPI                  |
+| Events                         | -                  | Seitenverlinkung             |
+| Freie Räume                    | FreeRoomsPage      | roomsAPI                     |
+| Hochschulsport                 | -                  | Seitenverlinkung             |
+| Lageplan                       | CampusMapPage      | Leaflet, mapsAPI (JSON-File) |
+| Mail.UP                        | -                  | Seitenverlinkung             |
+| Meine Leistungen               | GradesPage         | pulsAPI                      |
+| Mensa                          | MensaPage          | mensaAPI                     |
+| Moodle.UP                      | -                  | Seitenverlinkung             |
+| Nahverkehr                     | TransportPage      | transportAPI (VBB)           |
+| Neuigkeiten                    | NewsPage           | newsAPI (RSS-Feed)           |
+| Notrufnummern                  | EmergencyPage      | emergencyAPI (JSON-File)     |
+| Personensuche                  | PersonSearchPage   | personsAPI                   |
+| Raumplan                       | RoomPlanPage       | roomsAPI                     |
+| Stundenplan                    | TimetablePage      | pulsAPI                      |
+| UB Benutzerkonto               | LibraryAccountPage | PAIA                         |
+| UB Recherche                   | LibrarySearchPage  | libraryAPI, daiaAPI, lkzAPI  |
+| UNIshop                        | -                  | Seitenverlinkung             |
+| Vorlesungsverzeichnis          | LecturesPage       | pulsAPI                      |
+| Öffnungszeiten                 | OpeningsHoursPage  | openingsAPI                  |
+| -                              | -                  | -                            |
+| Authentifizierung              | LoginPage          | Moodle-Webservice            |
+| Einstellungen                  | SettingsPage       | -                            |
+| Info & Rechtliches             | ImpressumPage      | -                            |
 
 ## Wie die Anwendung funktioniert
 
