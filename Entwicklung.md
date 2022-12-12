@@ -36,6 +36,25 @@ $ ionic serve
 $ ionic capacitor run {android,ios}
 ```
 
+## config.dist.json und config.json
+
+Der Access Token (apikey) und Basic Auth String sind nicht im öffentlichen Repo enthalten. Damit das Projekt korrekt ausgeführt werden kann, müssen folgende Stellen (lokal) in [src/assets/config.dist.json](https://github.com/University-of-Potsdam-MM/Mobile.UP/blob/master/src/assets/config.dist.json) ersetzt und die Datei in `config.json` umbenannt werden:
+
+```json
+"accessToken": "[BASIC_AUTH_STRING]",
+…
+"apiToken": "[ACCESS_TOKEN]",
+```
+
+Dies kann entweder händisch oder mit Hilfe des [fillCredentials.sh](https://github.com/University-of-Potsdam-MM/Mobile.UP/blob/master/fillCredentials.sh)-Skripts geschehen:
+```
+./fillCredentials.sh "src/assets/config.dist.json" "ACCESS_TOKEN BASIC_AUTH_STRING"
+```
+
+Voraussetzung dafür ist, dass `ACCESS_TOKEN` und `BASIC_AUTH_STRING` als Umgebungsvariablen gesetzt sind.
+
+⚠️ Das Skript ersetzt die entsprechenden Stellen durch die Werte der Umgebungsvariablen und nennt die Datei automatisch in `config.json` um. **Die `config.dist.json` darf allerdings nicht aus dem Repo gelöscht werden. Entsprechende Änderungen sollten daher nicht in git commited werden.** ⚠️
+
 ## Hinzufügen einer neuen Page
 
 Für das Hinzufügen einer Page sollte am besten das `ionic-cli` verwendet werden:
