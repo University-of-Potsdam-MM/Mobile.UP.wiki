@@ -2,11 +2,10 @@
 
 Für die Entwicklung der Anwendung werden verschiedene Komponenten benötigt:
 
-- eine [Node und NPM-Installation](https://www.npmjs.com/get-npm) (Es ist zu empfehlen, dieses unter einem 
-Unix-Betriebssystem nicht als root zu installieren, [siehe hier](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md))
+- eine [Node und NPM-Installation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 - [Ionic](https://ionicframework.com/docs) & [Cordova](https://cordova.apache.org/#getstarted)
     `$ npm install -g cordova @ionic/cli`
-- eine [Android](https://developer.android.com/studio) oder [iOS](https://developer.apple.com/xcode/ide/) Entwicklungsumgebung
+- eine [Android](https://developer.android.com/studio) oder [iOS & macOS](https://developer.apple.com/xcode/ide/) Entwicklungsumgebung
 
 Die Entwicklungsumgebung kann dann wie folgt aufgesetzt werden:
 
@@ -55,7 +54,7 @@ Die Page `MyNewPage` wird dadurch im Verzeichnis `src/app/pages/my-new-page` ers
   }
 ```
 
-Damit die neue Page in der Anwendung verwendet wird, muss diese noch in der Datei `src/assets/config.json` unter `"modules"` eingetragen werden. Ansonsten würde diese nicht in der `HomePage` dargestellt werden und wäre daher auch nicht benutzbar. In der `src/assets/config.json` muss also noch folgender Eintrag erstellt werden:
+Damit die neue Page in der Anwendung verwendet wird, muss diese noch in den Dateien `src/assets/config.json` und `src/assets/config.dist.json` unter `"modules"` eingetragen werden. Ansonsten würde diese nicht in der `HomePage` dargestellt werden und wäre daher auch nicht benutzbar. In der `src/assets/config.json`/`src/assets/config.dist.json` muss also noch folgender Eintrag erstellt werden:
 
 ```json
 {
