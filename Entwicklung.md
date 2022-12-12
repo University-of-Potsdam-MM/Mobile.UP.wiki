@@ -25,7 +25,7 @@ $ git submodule update --init --recursive
 $ npm install
 ```
 
-(4) Ausführen der Anwendung lokal mit Entwicklungsserver
+(4) Ausführen der Anwendung lokal mit Entwicklungsserver (vorher beachten: [config.dist.json und config.json](https://github.com/University-of-Potsdam-MM/Mobile.UP/wiki/Entwicklung#configdistjson-und-configjson))
 ```shell script
 $ ionic serve
 ```
