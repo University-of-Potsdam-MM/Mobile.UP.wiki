@@ -44,11 +44,23 @@ $ ionic capacitor run {android,ios}
 **Achtung: Damit die App richtig funktioniert muss config.json vorhanden sein.**
 
 <h2> Deployen auf Emulator </h2>
-1. Schritte 1-4 von oben (clone, submodules, npm install, npm run build)
-2. Für Plattform (Android) updaten: ionic capacitor copy android 
-3. Projekt in Android Studio öffnen: npx cap run android 
+(1) Schritte 1-4 von oben 
+(2) Für Plattform (Android) updaten
+```shell script
+$ ionic capacitor copy android
+```
+
+3. Projekt in Android Studio öffnen
+```shell script
+$ ionic capacitor run android
+```
+
 4. Emulator (installieren und) starten
-5. Mit grünem Pfeil App über Run Config auf Emulator starten (Alternative: npx cap run android und Emulator auswählen)
+5. Mit grünem Pfeil App über Run Config auf Emulator starten.
+Alternative:
+```shell script
+$ npx cap run android
+```
 
 ## config.dist.json und config.json
 
