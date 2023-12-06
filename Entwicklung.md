@@ -25,16 +25,30 @@ $ git submodule update --init --recursive
 $ npm install
 ```
 
-(4) Ausführen der Anwendung lokal mit Entwicklungsserver (vorher beachten: [config.dist.json und config.json](https://github.com/University-of-Potsdam-MM/Mobile.UP/wiki/Entwicklung#configdistjson-und-configjson))
+(4) Bauen mit NPM
+```shell script
+$ npm run build
+```
+
+(5) Ausführen der Anwendung lokal mit Entwicklungsserver (vorher beachten: [config.dist.json und config.json](https://github.com/University-of-Potsdam-MM/Mobile.UP/wiki/Entwicklung#configdistjson-und-configjson))
 ```shell script
 $ ionic serve
 ```
 
-(5) Ausführen der Anwendung auf einem physisch vorhandenem Gerät
+(6) Ausführen der Anwendung auf einem physisch vorhandenem Gerät
 
 ```shell script
 $ ionic capacitor run {android,ios}
 ```
+
+**Achtung: Damit die App richtig funktioniert muss config.json vorhanden sein.**
+
+<h2> Deployen auf Emulator </h2>
+1. Schritte 1-4 von oben (clone, submodules, npm install, npm run build)
+2. Für Plattform (Android) updaten: ionic capacitor copy android 
+3. Projekt in Android Studio öffnen: npx cap run android 
+4. Emulator (installieren und) starten
+5. Mit grünem Pfeil App über Run Config auf Emulator starten (Alternative: npx cap run android und Emulator auswählen)
 
 ## config.dist.json und config.json
 
